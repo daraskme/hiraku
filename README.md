@@ -85,7 +85,7 @@ WebP に変換して `public/illustrations/<collection>/<slug>/sceneN.webp` に�
 - **サイトのソースコード**: MIT License（[LICENSE-CODE](LICENSE-CODE)）
 - **編集・付加コンテンツ**（教材ページの編集、語注、発問、解説、指導要領対応表など）:
   Creative Commons Attribution 4.0 International（[LICENSE-CONTENT](LICENSE-CONTENT)）
-- **原典本文**（例：新美南吉「手袋を買いに」）: パブリックドメイン
+- **原典本文**: 教材ごとの権利表示を参照。例：新美南吉「手袋を買いに」はパブリックドメイン。
 - **学習指導要領**（文部科学省告示）: 項目名・領域構造の引用にとどめ、本文転載は
   行っていません
 

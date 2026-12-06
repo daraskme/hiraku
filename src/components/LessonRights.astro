@@ -1,0 +1,31 @@
+---
+interface Props {
+  original: string;
+  editorial: string;
+}
+
+const { original, editorial } = Astro.props;
+const cc = (id: string) => {
+  switch (id) {
+    case 'CC-BY-4.0':
+      return { name: 'CC BY 4.0', url: 'https://creativecommons.org/licenses/by/4.0/deed.ja' };
+    case 'CC-BY-SA-4.0':
+      return { name: 'CC BY-SA 4.0', url: 'https://creativecommons.org/licenses/by-sa/4.0/deed.ja' };
+    default:
+      return null;
+  }
+};
+const originalCC = cc(original);
+const editorialCC = cc(editorial);
+---
+
+<span class="lesson-rights">
+  原典：
+  {original === 'PublicDomain' ? 'パブリックドメイン'
+    : original === 'AllRightsReserved' ? '著作権保護期間中'
+    : originalCC ? <a href={originalCC.url}>{originalCC.name}</a>
+    : '権利状態未確認'}
+  ／ ひらく独自の編集・解説：
+  {editorialCC ? <a href={editorialCC.url}>{editorialCC.name}</a> : 'ライセンス未確認'}
+  <span>（第三者の著作物・引用部分を除く）</span>
+</span>

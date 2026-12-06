@@ -66,7 +66,7 @@ export async function GET() {
 
   const body = JSON.stringify({
     generatedAt: new Date().toISOString(),
-    license: 'Editorial: CC BY 4.0 / Original texts: Public Domain',
+    license: 'See license_editorial and license_original for each lesson',
     source: 'https://github.com/daraskme/hiraku',
     total: lessons.length,
     collections: COLLECTIONS,
