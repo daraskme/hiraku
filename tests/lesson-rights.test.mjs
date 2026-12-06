@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
 
 const cases = [
+  ['kokugo2/kaeru-no-eraso', '著作権保護期間中', 'ライセンス未確認'],
   ['kotoko3/maruyama-masao-chokokka', '著作権保護期間中', 'CC BY 4.0'],
   ['kotoko3/kobayashi-mujou-toiu-koto', '著作権保護期間中', 'CC BY 4.0'],
   ['kokugo3/tebukuro-wo-kaini', 'パブリックドメイン', 'CC BY 4.0'],
@@ -31,6 +32,8 @@ test('API does not override per-lesson rights', () => {
   const api = JSON.parse(readFileSync('dist/api/lessons.json', 'utf8'));
   assert.doesNotMatch(api.license, /Public Domain/);
   const statuses = new Map(api.lessons.map((lesson) => [lesson.id, lesson.license_original]));
+  assert.equal(statuses.get('kaeru-no-eraso'), 'AllRightsReserved');
+  assert.equal(api.lessons.find((lesson) => lesson.id === 'kaeru-no-eraso')?.license_editorial, 'Unknown');
   assert.equal(statuses.get('maruyama-masao-chokokka'), 'AllRightsReserved');
   assert.equal(statuses.get('tebukuro-wo-kaini'), 'PublicDomain');
   assert.equal(statuses.get('sentence-patterns'), 'CC-BY-SA-4.0');
