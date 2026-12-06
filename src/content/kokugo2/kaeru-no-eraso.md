@@ -5,9 +5,9 @@ author_dates: "1903–1988"
 era: 昭和初期
 original_year: 1928
 source:
-  text: 青空文庫
-  url: https://www.aozora.gr.jp/cards/000146/card1031.html
-  base: "草野心平『第百階級』所収「ぐりまの死」「青イタリヤン」などのカエル詩群からの簡約版。"
+  text: 国立国会図書館サーチ（『第百階級』の書誌情報）
+  url: https://ndlsearch.ndl.go.jp/books/R100000039-I1026933
+  base: "参考文献：草野心平『第百階級』。掲載した簡約文と原典の対応関係・再利用条件は未確認。"
 school_stage: shogaku
 grade: 2
 subject: 国語
@@ -25,8 +25,8 @@ keywords:
   - 擬音語
   - 昭和
 cover_image: /illustrations/kokugo2/kaeru-no-eraso/scene1.webp
-license_editorial: CC-BY-4.0
-license_original: PublicDomain
+license_editorial: Unknown
+license_original: AllRightsReserved
 goals:
   - 詩を声に出して、おとのリズムを たのしむ
   - 「いみが わからないことば」が しでは どんな はたらきを するか かんがえる
@@ -63,7 +63,9 @@ related_lessons:
     reason: 同じく「擬音語の詩」 — 中原中也「サーカス」
 ---
 
-<h3>カエル の こえ (草野心平の しに もとづく)</h3>
+<h3>カエル の こえ (教材用の簡約文)</h3>
+
+<p>以下は草野心平の詩の原文として掲載しているものではありません。原典との対応関係と、この簡約文の再利用条件は確認できていません。</p>
 
 <blockquote class="song">
 <p>

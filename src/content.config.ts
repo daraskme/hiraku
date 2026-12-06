@@ -44,7 +44,7 @@ const lessonSchema = z.object({
   description: z.string(),
   keywords: z.array(z.string()).default([]),
   license_editorial: z.string().default('CC-BY-4.0'),
-  license_original: z.string().default('PublicDomain'),
+  license_original: z.string().default('Unknown'),
   goals: z.array(z.string()).default([]),
   glossary: z
     .array(

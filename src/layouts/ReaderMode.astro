@@ -9,6 +9,7 @@
  */
 import type { CollectionEntry } from 'astro:content';
 import '../styles/global.css';
+import LessonRights from '../components/LessonRights.astro';
 
 type AnyLesson =
   | CollectionEntry<'kokugo1'>
@@ -309,6 +310,7 @@ const lessonUrl = `/library/${collection}/${lesson.id}`;
         </div>
       </main>
 
+      <p><LessonRights original={d.license_original} editorial={d.license_editorial} /></p>
       <footer class="reader-footer">
         <span class="reader-footer__chip">READER MODE</span>
         <span class="reader-footer__hint">

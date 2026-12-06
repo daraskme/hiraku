@@ -1,5 +1,6 @@
 ---
 import Base from './Base.astro';
+import LessonRights from '../components/LessonRights.astro';
 import type { CollectionEntry } from 'astro:content';
 import { getCollection } from 'astro:content';
 import { findPathsForLesson } from '../data/paths';
@@ -711,12 +712,7 @@ const guidelineDoc = d.school_stage === 'kotoko'
             : d.source.text}
           {d.source.base && <>（底本：{d.source.base}）</>}
         </li>
-        <li><strong>原文の権利</strong>: パブリックドメイン</li>
-        <li>
-          <strong>編集・語注・発問・解説</strong>:
-          <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" target="_blank" rel="license noopener">CC BY 4.0</a>
-          &copy; project_procopios contributors
-        </li>
+        <li><LessonRights original={d.license_original} editorial={d.license_editorial} /></li>
       </ul>
     </section>
   </article>
